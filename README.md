@@ -1,21 +1,27 @@
-# VANTA — Real Estate, Remixed
+# OFF/SITE — Cultural Real Estate
 
-An experimental bilingual (Arabic/English) real-estate developer website with a Gen Z visual identity.
+A bilingual experimental real-estate developer website designed as an interactive American-style editorial issue rather than a conventional corporate homepage.
+
+## Creative direction
+
+OFF/SITE treats every development like a cultural release. The design combines editorial art direction, urban wayfinding, raw print graphics, architectural photography and interactive planning tools.
 
 ## Features
-- Responsive one-page experience
-- Arabic / English language toggle
-- Animated canvas background and custom cursor
-- Interactive project cards and project modal
-- Scroll reveals, counters, kinetic ticker and magnetic CTA
-- No build step required
 
-## Run locally
-Open `index.html` directly, or use any static server:
+- Arabic and English content
+- Interactive live neighborhood map
+- Long-form project “drops”
+- City Mixer with three neighborhood personalities
+- Dynamic block configurator and sliders
+- Receipt-style development methodology
+- Project detail dialogs
+- Fully responsive static website
+- No build process required
 
-```bash
-python3 -m http.server 8000
-```
+## Files
 
-## Deploy
-The project is compatible with GitHub Pages, Hostinger static hosting, Netlify and Vercel.
+- `index.html`
+- `styles.css`
+- `script.js`
+
+Open `index.html` directly or deploy the repository to GitHub Pages, Hostinger, Netlify or Vercel.
